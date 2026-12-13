@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bfmx8ujwdcrpm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uyk4b"]
+
+[node name="Control" type="Control" unique_id=927377836]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="." unique_id=319140989]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Panel" type="Panel" parent="." unique_id=407937681]
+modulate = Color(0.49803922, 1, 1, 1)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_uyk4b")

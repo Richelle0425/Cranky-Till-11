@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b31rvlrop17sc"]
+
+[ext_resource type="Texture2D" uid="uid://ck3f2qqpo16jr" path="res://assets/CT11_chair2.png" id="1_dca5y"]
+
+[node name="chair2" type="StaticBody2D" unique_id=1411753891]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=751982192]
+position = Vector2(1, 0)
+texture = ExtResource("1_dca5y")

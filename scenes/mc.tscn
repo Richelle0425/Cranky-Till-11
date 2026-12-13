@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dsxvi6jhjbdld"]
+
+[ext_resource type="Texture2D" uid="uid://dlj5xcpfu02iw" path="res://assets/CT11_MC.png" id="1_yc5nw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i6vl1"]
+atlas = ExtResource("1_yc5nw")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a6s5m"]
+atlas = ExtResource("1_yc5nw")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vlp1l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i6vl1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a6s5m")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yc5nw"]
+size = Vector2(15, 6)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1167949610]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1099358507]
+sprite_frames = SubResource("SpriteFrames_vlp1l")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1453324405]
+position = Vector2(0.5, 13)
+shape = SubResource("RectangleShape2D_yc5nw")

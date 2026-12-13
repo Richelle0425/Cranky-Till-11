@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dc7fd7icrq1th"]
+
+[ext_resource type="Texture2D" uid="uid://0lbqdbpx3wps" path="res://assets/CT11_chair.png" id="1_ncdyv"]
+
+[node name="chair1" type="StaticBody2D" unique_id=1337613941]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1647408617]
+texture = ExtResource("1_ncdyv")

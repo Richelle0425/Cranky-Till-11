@@ -1,0 +1,353 @@
+[gd_scene format=3 uid="uid://boipm8oqq3ej"]
+
+[ext_resource type="Script" uid="uid://cxdqe8tfw0ymi" path="res://level_8.gd" id="1_1xcjx"]
+[ext_resource type="PackedScene" uid="uid://bvain4l6kbbq" path="res://scenes/game.tscn" id="2_23fq3"]
+[ext_resource type="PackedScene" uid="uid://dsxvi6jhjbdld" path="res://scenes/mc.tscn" id="3_mjcbx"]
+[ext_resource type="Script" uid="uid://dwtdwxaildxas" path="res://scenes/mc.gd" id="4_ms1hu"]
+[ext_resource type="Texture2D" uid="uid://nl1xshbp5qu8" path="res://assets/CT11_diary.png" id="5_mjcbx"]
+[ext_resource type="FontFile" uid="uid://d1n8gtpf60kow" path="res://Pixel1.ttf" id="6_w53co"]
+[ext_resource type="Texture2D" uid="uid://fl4eado0dexp" path="res://assets/CT11_X.png" id="7_6muk6"]
+[ext_resource type="PackedScene" uid="uid://da26f7txt44r5" path="res://scenes/DAY8.tscn" id="8_mjcbx"]
+[ext_resource type="Script" uid="uid://m3mhun3cuojm" path="res://scenes/win.gd" id="9_3ejit"]
+[ext_resource type="Texture2D" uid="uid://djwtg7wrpatdc" path="res://assets/CT11_drawerdiary.png" id="10_ms1hu"]
+[ext_resource type="Texture2D" uid="uid://cuabnsjmfmf5" path="res://assets/CT11_drawernodiary.png" id="11_ddlhw"]
+
+[sub_resource type="Theme" id="Theme_que50"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hey2k"]
+bg_color = Color(0.8913392, 0.7498433, 0.49131495, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.42043036, 0.17938459, 2.0214916e-06, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8uepa"]
+bg_color = Color(0.18717611, 0.18717617, 0.18717602, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_172wr"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g2hoc"]
+size = Vector2(14.666687, 15)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mjcbx"]
+bg_color = Color(0.89059, 0.89059, 0.8905901, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ms1hu"]
+size = Vector2(14.3333435, 15)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hey2k"]
+size = Vector2(320, 359)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w53co"]
+size = Vector2(16, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6muk6"]
+size = Vector2(29, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ebxmt"]
+size = Vector2(28, 15)
+
+[node name="level_8" type="Node2D" unique_id=586310108]
+script = ExtResource("1_1xcjx")
+
+[node name="game" parent="." unique_id=2085636246 instance=ExtResource("2_23fq3")]
+
+[node name="mc" parent="." unique_id=1167949610 instance=ExtResource("3_mjcbx")]
+z_index = 1
+position = Vector2(-121, -23)
+script = ExtResource("4_ms1hu")
+
+[node name="Camera2D" type="Camera2D" parent="mc" unique_id=1098072080]
+zoom = Vector2(5, 5)
+limit_left = -160
+limit_top = -180
+limit_right = 160
+limit_bottom = 180
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=613133263]
+
+[node name="Panel" type="Panel" parent="CanvasLayer" unique_id=159700840]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 990.0
+offset_top = 180.0
+offset_right = -27.0
+offset_bottom = -104.0
+theme = SubResource("Theme_que50")
+theme_override_styles/panel = SubResource("StyleBoxFlat_hey2k")
+
+[node name="Panel" type="Panel" parent="CanvasLayer/Panel" unique_id=686258947]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -7.3320003
+anchor_top = -0.50200003
+anchor_right = 1.2140001
+anchor_bottom = 1.279
+offset_left = 1005.82
+offset_top = 197.72801
+offset_right = -45.890015
+offset_bottom = -349.55603
+
+[node name="Panel2" type="Panel" parent="CanvasLayer/Panel" unique_id=2030040151]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -7.3320003
+anchor_top = -0.50200003
+anchor_right = 1.2140001
+anchor_bottom = 1.279
+offset_left = 1005.82
+offset_top = 430.72803
+offset_right = -45.890015
+offset_bottom = -116.55603
+
+[node name="Panel3" type="Panel" parent="CanvasLayer/Panel" unique_id=1691525912]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -7.3320003
+anchor_top = -0.50200003
+anchor_right = 1.2140001
+anchor_bottom = 1.279
+offset_left = 1005.82
+offset_top = 314.72803
+offset_right = -45.890015
+offset_bottom = -232.55603
+
+[node name="diary" type="Sprite2D" parent="CanvasLayer/Panel" unique_id=312616864]
+visible = false
+position = Vector2(66.00012, 66)
+scale = Vector2(6, 6)
+texture = ExtResource("5_mjcbx")
+
+[node name="Label" type="Label" parent="CanvasLayer/Panel" unique_id=32408959]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -7.4110003
+anchor_top = -0.522
+anchor_right = 1.133
+anchor_bottom = 1.35
+offset_left = 1021.48505
+offset_top = 347.008
+offset_right = -39.955
+offset_bottom = -280.40002
+theme_override_fonts/font = ExtResource("6_w53co")
+theme_override_styles/normal = SubResource("StyleBoxFlat_8uepa")
+text = "SARAH'S
+REASON"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Time" type="Panel" parent="CanvasLayer" unique_id=1280549228]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1014.0
+offset_bottom = -612.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Time" unique_id=1971467392]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 28.882002
+anchor_bottom = 16.302
+offset_left = 9.330996
+offset_top = 8.438564
+offset_right = -1105.949
+offset_bottom = -555.4335
+text = "Time : "
+
+[node name="fail" type="Panel" parent="CanvasLayer" unique_id=1194303203]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 7.0
+offset_right = -566.0
+offset_bottom = -543.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/fail" unique_id=1320410254]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.52400005
+anchor_top = -6.623
+anchor_right = 1.4810001
+anchor_bottom = 1.0
+offset_left = 310.82404
+offset_top = 663.054
+offset_right = -283.05603
+offset_bottom = -48.0
+theme_override_fonts/font = ExtResource("6_w53co")
+theme_override_font_sizes/font_size = 32
+text = "TASK STATUS : NOT COMPLETED"
+
+[node name="Label2" type="Label" parent="CanvasLayer/fail" unique_id=1760056233]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.988
+anchor_bottom = 7.741
+offset_left = 16.0
+offset_top = 57.0
+offset_right = -388.088
+offset_bottom = -570.244
+theme_override_colors/font_color = Color(1, 0.13999999, 0.13999999, 1)
+theme_override_fonts/font = ExtResource("6_w53co")
+text = "TASK :  FIND OUT WHY MOM NEEDS TO CHEER UP FROM A GUY"
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=1662775108]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 992.0
+offset_top = 547.0
+offset_right = -3.0
+offset_bottom = -59.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.18359005, 0.18359059, 0.18359026, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_w53co")
+theme_override_styles/normal = SubResource("StyleBoxFlat_172wr")
+text = "SHOW INVENTORY"
+
+[node name="Y" type="Sprite2D" parent="CanvasLayer" unique_id=962547552]
+position = Vector2(967, 203)
+scale = Vector2(3, 3)
+texture = ExtResource("7_6muk6")
+
+[node name="Y" type="Area2D" parent="CanvasLayer/Y" unique_id=472296409]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/Y/Y" unique_id=595552918]
+position = Vector2(-9.536743e-06, 0)
+shape = SubResource("RectangleShape2D_g2hoc")
+
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer" unique_id=391687016]
+
+[node name="diary" type="Panel" parent="CanvasLayer" unique_id=645249400]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 213.0
+offset_top = 133.0
+offset_right = -254.0
+offset_bottom = -92.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_mjcbx")
+
+[node name="diary" type="Label" parent="CanvasLayer/diary" unique_id=675771901]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 16.0
+offset_right = 666.0
+offset_bottom = 412.0
+theme_override_colors/font_color = Color(0.066755, 0.066755, 0.066755, 1)
+theme_override_fonts/font = ExtResource("6_w53co")
+text = "08/11/26
+
+DEAR DIARY,
+
+IT IS THREE MORE DAYS UNTIL THAT DAY. AGAIN, EVERY YEAR, I FEEL SO
+
+DEAFEATED. ITS LIKE THERE IS AN INIVISIBLE CHAIN THAT I CAN'T SEEM
+
+TO BREAK THROUGH NO MATTER WHAT. YEAR AFTER YEAR, I AM ALWAYS 
+
+REMINDED OF HIM. HOW MY HEART HURTS SO MUCH, THINKING ABOUT THE DAY 
+
+HE LEFT ME. THE DAY HE LEFT US. HOW I WISH I COULD TURN BACK TIME,
+
+AND JUST DO ANYTHING TO BRING BACK THOSE MEMORIES. ALTHOUGH I KNOW
+
+THAT NO MATTER WHAT I DO, FATE HAS ITS WAY TO SEPARATE US, I WISH TO 
+
+FINALLY LET GO OF THIS PAIN THAT HAS BEEN CLINGING TO MY HEART SINCE
+
+THAT DAY...."
+
+[node name="X" type="Sprite2D" parent="CanvasLayer" unique_id=2009614841]
+visible = false
+position = Vector2(916, 117.000015)
+scale = Vector2(3, 3)
+texture = ExtResource("7_6muk6")
+
+[node name="X" type="Area2D" parent="CanvasLayer/X" unique_id=656069302]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/X/X" unique_id=950529588]
+position = Vector2(-0.1666565, -0.16667175)
+shape = SubResource("RectangleShape2D_ms1hu")
+
+[node name="end" parent="CanvasLayer" unique_id=1436463844 instance=ExtResource("8_mjcbx")]
+
+[node name="Button2" type="Button" parent="CanvasLayer" unique_id=1414265967]
+anchors_preset = -1
+anchor_right = 1.011
+anchor_bottom = 1.0
+offset_left = 968.0
+offset_top = 592.0
+offset_right = -15.671997
+theme_override_fonts/font = ExtResource("6_w53co")
+text = "BACK TO MAIN MENU"
+
+[node name="win" type="Area2D" parent="." unique_id=1954131830]
+script = ExtResource("9_3ejit")
+
+[node name="win" type="CollisionShape2D" parent="win" unique_id=66386682]
+position = Vector2(-104, -3)
+shape = SubResource("RectangleShape2D_hey2k")
+
+[node name="drawerdiary" type="Sprite2D" parent="." unique_id=1762947937]
+visible = false
+position = Vector2(23.5, -123.5)
+texture = ExtResource("10_ms1hu")
+
+[node name="drawerdiary" type="Area2D" parent="drawerdiary" unique_id=2000935312]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="drawerdiary/drawerdiary" unique_id=2053913076]
+position = Vector2(6.5, -4.5)
+shape = SubResource("RectangleShape2D_w53co")
+
+[node name="drawerclosed" type="Area2D" parent="." unique_id=460877712]
+
+[node name="drawerclosed" type="CollisionShape2D" parent="drawerclosed" unique_id=1999668931]
+position = Vector2(24, -122)
+shape = SubResource("RectangleShape2D_6muk6")
+
+[node name="drawerempty" type="Sprite2D" parent="." unique_id=991841131]
+visible = false
+position = Vector2(23.5, -123.5)
+texture = ExtResource("11_ddlhw")
+
+[node name="drawerempty" type="Area2D" parent="drawerempty" unique_id=2051196200]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="drawerempty/drawerempty" unique_id=262108343]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_ebxmt")
+
+[connection signal="pressed" from="CanvasLayer/Button" to="." method="_on_button_pressed"]
+[connection signal="input_event" from="CanvasLayer/Y/Y" to="." method="_on_y_input_event"]
+[connection signal="input_event" from="CanvasLayer/X/X" to="." method="_on_x_input_event"]
+[connection signal="pressed" from="CanvasLayer/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="body_entered" from="win" to="." method="_on_win_body_entered"]
+[connection signal="input_event" from="drawerdiary/drawerdiary" to="." method="_on_drawerdiary_input_event"]
+[connection signal="input_event" from="drawerclosed" to="." method="_on_drawerclosed_input_event"]

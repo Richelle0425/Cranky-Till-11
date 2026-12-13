@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://qtwhhj1j41vy"]
+
+[ext_resource type="AudioStream" uid="uid://bhqoricl2pdwb" path="res://chill-groove-1-jazz-electronicahip-hop-90bpm-251s-14342.mp3" id="1_d2dya"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" unique_id=1161025899]
+stream = ExtResource("1_d2dya")

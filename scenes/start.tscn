@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://b5udnrbvuyifw"]
+
+[ext_resource type="FontFile" uid="uid://d1n8gtpf60kow" path="res://Pixel1.ttf" id="1_u80x2"]
+[ext_resource type="Script" uid="uid://d31ntwr5021q2" path="res://scenes/next.gd" id="2_bodal"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7ownm"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l6mi7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tdi4u"]
+bg_color = Color(0.32729903, 0.3272991, 0.3272989, 1)
+
+[node name="end" type="Control" unique_id=1436463844]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=1025374287]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0270001
+offset_right = 4.0
+offset_bottom = -10.496033
+theme_override_styles/panel = SubResource("StyleBoxFlat_7ownm")
+
+[node name="Label" type="Label" parent="Panel" unique_id=2043053454]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 11.0
+offset_right = 2117.0
+offset_bottom = 467.0
+theme_override_fonts/font = ExtResource("1_u80x2")
+theme_override_font_sizes/font_size = 24
+text = "HI GUYS, I WAS BORN IN 11/11/2015.
+LIFE HAS BEEN GREAT…
+
+EXCEPT THAT LATELY…
+
+MY MOM ACTS KIND OF WEIRD..
+
+ITS LIKE SHE GETS VERY CRANKY OVER SMALL THINGS
+
+LIKE THAT TIME I ATE ORANGES, SHE GOT MAD 
+“STOP EATING THE ORANGES, THEY MAKE ME FEEL SICK”
+OR WHEN I WAS WORE A PINK DRESS SHE GOT MAD “DON’T WEAR THAT DRESS,
+ITS VERY UGLY” WHEN IT IS JUST A NORMAL DRESS?
+
+ONE DAY I HAD ENOUGH. AS HER ONLY CHILD, I WANTED TO DO SOMETHING.
+THE THING IS, SHE WOULD NOT LET ME CLOSE TO HER. EVER. SHE IS CRANKY ALL DAY.
+WELL,
+EXCEPT WHEN SHE SLEEPS. EVERYDAY, SHE GOES TO BED AT 11
+SO WHILE EVERYONE IS OUT PARTYING, I DECIDED TO GAMBLE WITH MY LIFE
+AND TRY TO INVESTIGATE WHAT IS HAPPENING WITH MY CRANKY MOTHER. 
+
+HUSS HUSS HUSS.
+"
+
+[node name="next" type="Button" parent="." unique_id=1699749800]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.021
+offset_left = 911.0
+offset_top = 37.0
+offset_right = -17.0
+offset_bottom = -545.60803
+theme_override_fonts/font = ExtResource("1_u80x2")
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxFlat_l6mi7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_tdi4u")
+text = "NEXT"
+script = ExtResource("2_bodal")
+
+[connection signal="pressed" from="next" to="next" method="_on_pressed"]

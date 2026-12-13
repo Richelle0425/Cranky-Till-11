@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://cgj7t3mxmwxdr"]
+
+[ext_resource type="FontFile" uid="uid://d1n8gtpf60kow" path="res://Pixel1.ttf" id="1_v85yn"]
+[ext_resource type="Script" uid="uid://d31ntwr5021q2" path="res://scenes/next.gd" id="2_ihcgq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7ownm"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l6mi7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tdi4u"]
+bg_color = Color(0.32729903, 0.3272991, 0.3272989, 1)
+
+[node name="Control" type="Control" unique_id=1436463844]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=1025374287]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0270001
+offset_right = 4.0
+offset_bottom = -10.496033
+theme_override_styles/panel = SubResource("StyleBoxFlat_7ownm")
+
+[node name="Label" type="Label" parent="Panel" unique_id=2043053454]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 89.0
+offset_right = 1181.0
+offset_bottom = 545.0
+theme_override_fonts/font = ExtResource("1_v85yn")
+theme_override_font_sizes/font_size = 48
+text = "DAY 2 SUMMARY
+
+IS SHE CRANKY BECAUSE SHE IS
+
+NOT DOING WELL AT HER WORK?
+
+BUT WHY IS SHE NOT DOING WELL
+
+AT HER WORK?"
+
+[node name="next" type="Button" parent="." unique_id=1699749800]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.021
+offset_left = 901.0
+offset_top = 549.0
+offset_right = -27.0
+offset_bottom = -33.608032
+theme_override_fonts/font = ExtResource("1_v85yn")
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxFlat_l6mi7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_tdi4u")
+text = "NEXT"
+script = ExtResource("2_ihcgq")
+
+[connection signal="pressed" from="next" to="next" method="_on_pressed"]

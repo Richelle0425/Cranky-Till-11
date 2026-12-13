@@ -1,0 +1,601 @@
+[gd_scene format=3 uid="uid://2446dkdlokxi"]
+
+[ext_resource type="Script" uid="uid://bxwuu57ojuk8o" path="res://level_6.gd" id="1_e3utc"]
+[ext_resource type="PackedScene" uid="uid://bvain4l6kbbq" path="res://scenes/game.tscn" id="2_ymwnx"]
+[ext_resource type="PackedScene" uid="uid://dsxvi6jhjbdld" path="res://scenes/mc.tscn" id="3_adfb8"]
+[ext_resource type="Script" uid="uid://dwtdwxaildxas" path="res://scenes/mc.gd" id="4_j7y2l"]
+[ext_resource type="Texture2D" uid="uid://ddfjvsqqn8l1b" path="res://assets/CT11_phone.png" id="5_epfji"]
+[ext_resource type="FontFile" uid="uid://d1n8gtpf60kow" path="res://Pixel1.ttf" id="6_83tf8"]
+[ext_resource type="Texture2D" uid="uid://fl4eado0dexp" path="res://assets/CT11_X.png" id="7_enqdf"]
+[ext_resource type="Texture2D" uid="uid://debfrvh3yhn7d" path="res://assets/CT11_yt.png" id="8_lgfmy"]
+[ext_resource type="Texture2D" uid="uid://de25t8ck583qp" path="res://assets/CT11_wa.png" id="9_5kl8g"]
+[ext_resource type="Texture2D" uid="uid://dhip31elh0jwj" path="res://assets/CT11_ps.png" id="10_kljjn"]
+[ext_resource type="Texture2D" uid="uid://3ummyv7w1d3w" path="res://assets/CT11_gallery.png" id="11_fqw3r"]
+[ext_resource type="Texture2D" uid="uid://c5q7onr76ejys" path="res://assets/CT11_gmail.png" id="12_rd5uj"]
+[ext_resource type="Texture2D" uid="uid://l68w2rjemqnm" path="res://assets/CT11_sm.png" id="14_7e2h5"]
+[ext_resource type="Texture2D" uid="uid://bjj7dhyau42eu" path="res://assets/CT11_smpic.png" id="15_e3utc"]
+[ext_resource type="Texture2D" uid="uid://bva0rxa8a557u" path="res://assets/CT11_nancyfb.png" id="15_r7cvq"]
+[ext_resource type="PackedScene" uid="uid://b468g7p1u44jp" path="res://scenes/DAY6.tscn" id="16_e3utc"]
+[ext_resource type="Script" uid="uid://m3mhun3cuojm" path="res://scenes/win.gd" id="17_acdgk"]
+
+[sub_resource type="Theme" id="Theme_que50"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hey2k"]
+bg_color = Color(0.8913392, 0.7498433, 0.49131495, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.42043036, 0.17938459, 2.0214916e-06, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8uepa"]
+bg_color = Color(0.18717611, 0.18717617, 0.18717602, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_172wr"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g2hoc"]
+size = Vector2(14.666687, 15)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_igmy8"]
+bg_color = Color(0.9297146, 0.9297147, 0.9297146, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.6913568, 0.69135684, 0.6913566, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5xqnf"]
+bg_color = Color(0.4430398, 0.6613504, 0.954065, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q7pjq"]
+size = Vector2(45, 46)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gnwwf"]
+size = Vector2(16, 15)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ls1u8"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tpdgj"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jh518"]
+size = Vector2(14, 12.85714)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ymwnx"]
+bg_color = Color(0.4862745, 0.5529412, 0.95686275, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.14901961, 0.12941177, 0.5803922, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hey2k"]
+size = Vector2(110, 78)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vorqn"]
+size = Vector2(8, 12)
+
+[node name="level_6" type="Node2D" unique_id=586310108]
+script = ExtResource("1_e3utc")
+
+[node name="game" parent="." unique_id=2085636246 instance=ExtResource("2_ymwnx")]
+
+[node name="mc" parent="." unique_id=1167949610 instance=ExtResource("3_adfb8")]
+z_index = 1
+position = Vector2(-121, -23)
+script = ExtResource("4_j7y2l")
+
+[node name="Camera2D" type="Camera2D" parent="mc" unique_id=1098072080]
+zoom = Vector2(5, 5)
+limit_left = -160
+limit_top = -180
+limit_right = 160
+limit_bottom = 180
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=613133263]
+
+[node name="Panel" type="Panel" parent="CanvasLayer" unique_id=159700840]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 990.0
+offset_top = 180.0
+offset_right = -27.0
+offset_bottom = -104.0
+theme = SubResource("Theme_que50")
+theme_override_styles/panel = SubResource("StyleBoxFlat_hey2k")
+
+[node name="Panel" type="Panel" parent="CanvasLayer/Panel" unique_id=686258947]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -7.3320003
+anchor_top = -0.50200003
+anchor_right = 1.2140001
+anchor_bottom = 1.279
+offset_left = 1005.82
+offset_top = 197.72801
+offset_right = -45.890015
+offset_bottom = -349.55603
+
+[node name="Panel2" type="Panel" parent="CanvasLayer/Panel" unique_id=2030040151]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -7.3320003
+anchor_top = -0.50200003
+anchor_right = 1.2140001
+anchor_bottom = 1.279
+offset_left = 1005.82
+offset_top = 430.72803
+offset_right = -45.890015
+offset_bottom = -116.55603
+
+[node name="Panel3" type="Panel" parent="CanvasLayer/Panel" unique_id=1691525912]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -7.3320003
+anchor_top = -0.50200003
+anchor_right = 1.2140001
+anchor_bottom = 1.279
+offset_left = 1005.82
+offset_top = 314.72803
+offset_right = -45.890015
+offset_bottom = -232.55603
+
+[node name="phone" type="Sprite2D" parent="CanvasLayer/Panel" unique_id=312616864]
+visible = false
+position = Vector2(66.00012, 66)
+scale = Vector2(6, 6)
+texture = ExtResource("5_epfji")
+
+[node name="Label" type="Label" parent="CanvasLayer/Panel" unique_id=32408959]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -7.4110003
+anchor_top = -0.522
+anchor_right = 1.133
+anchor_bottom = 1.35
+offset_left = 1021.48505
+offset_top = 347.008
+offset_right = -39.955
+offset_bottom = -280.40002
+theme_override_fonts/font = ExtResource("6_83tf8")
+theme_override_styles/normal = SubResource("StyleBoxFlat_8uepa")
+text = "RELATION-
+SHIP
+EVIDENCE"
+
+[node name="Time" type="Panel" parent="CanvasLayer" unique_id=1280549228]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1014.0
+offset_bottom = -612.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Time" unique_id=1971467392]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 28.882002
+anchor_bottom = 16.302
+offset_left = 9.330996
+offset_top = 8.438564
+offset_right = -1105.949
+offset_bottom = -555.4335
+text = "Time : "
+
+[node name="fail" type="Panel" parent="CanvasLayer" unique_id=1194303203]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 7.0
+offset_right = -566.0
+offset_bottom = -543.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/fail" unique_id=1320410254]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.52400005
+anchor_top = -6.623
+anchor_right = 1.4810001
+anchor_bottom = 1.0
+offset_left = 310.82404
+offset_top = 663.054
+offset_right = -283.05603
+offset_bottom = -48.0
+theme_override_fonts/font = ExtResource("6_83tf8")
+theme_override_font_sizes/font_size = 32
+text = "TASK STATUS : NOT COMPLETED"
+
+[node name="Label2" type="Label" parent="CanvasLayer/fail" unique_id=1760056233]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.988
+anchor_bottom = 7.741
+offset_left = 16.0
+offset_top = 57.0
+offset_right = -388.088
+offset_bottom = -570.244
+theme_override_colors/font_color = Color(1, 0.13999999, 0.13999999, 1)
+theme_override_fonts/font = ExtResource("6_83tf8")
+text = "TASK :  FIND OUT SARAH'S RELATIONSHIP WITH MOM"
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=1662775108]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 992.0
+offset_top = 547.0
+offset_right = -3.0
+offset_bottom = -59.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.18359005, 0.18359059, 0.18359026, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_83tf8")
+theme_override_styles/normal = SubResource("StyleBoxFlat_172wr")
+text = "SHOW INVENTORY"
+
+[node name="Y" type="Sprite2D" parent="CanvasLayer" unique_id=962547552]
+position = Vector2(967, 203)
+scale = Vector2(3, 3)
+texture = ExtResource("7_enqdf")
+
+[node name="Y" type="Area2D" parent="CanvasLayer/Y" unique_id=472296409]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/Y/Y" unique_id=595552918]
+position = Vector2(-9.536743e-06, 0)
+shape = SubResource("RectangleShape2D_g2hoc")
+
+[node name="email" type="Panel" parent="CanvasLayer" unique_id=1413376113]
+visible = false
+z_index = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 141.0
+offset_top = 149.0
+offset_right = -245.0
+offset_bottom = -102.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_igmy8")
+
+[node name="Label" type="Label" parent="CanvasLayer/email" unique_id=355450283]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.27100003
+anchor_top = -0.36
+anchor_right = 1.3440001
+anchor_bottom = 1.2390001
+offset_left = 226.58601
+offset_top = 169.92
+offset_right = -263.50403
+offset_bottom = -109.071045
+theme_override_colors/font_color = Color(0.20511743, 0.20511743, 0.20511743, 1)
+theme_override_fonts/font = ExtResource("6_83tf8")
+theme_override_font_sizes/font_size = 24
+text = "DEAR MRS NANCY,
+
+LATELY, I'VE NOTICED A LOT OF MISTAKES IN YOUR WORK. 
+I BELIEVE THAT THIS IS ODD OF YOU, CONSIDERING THAT
+YOU ARE ONE OF THE MOST DILIGENT WORKERS WE HAVE.
+
+IS EVERYTHING OKAY ON YOUR SIDE?
+DO TRY TO GET YOURSELF TOGETHER.
+I HOPE TO SEE BETTER WORK PERFORMANCE. THANK YOU. 
+
+BEST WISHES,
+JOHNSON WINSTON
+HEAD MANAGER OF TRAVELNGO"
+
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer" unique_id=391687016]
+
+[node name="front" type="Control" parent="CanvasLayer" unique_id=1434979802]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="login" type="Panel" parent="CanvasLayer/front" unique_id=1338525715]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 399.0
+offset_top = 125.0
+offset_right = -441.0
+offset_bottom = -43.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_5xqnf")
+
+[node name="enter" type="Button" parent="CanvasLayer/front" unique_id=481942310]
+z_index = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.024
+offset_left = 496.0
+offset_top = 485.0
+offset_right = -533.0
+offset_bottom = -124.552
+theme_override_colors/font_hover_color = Color(0.95, 0.18999998, 0.18999998, 1)
+theme_override_fonts/font = ExtResource("6_83tf8")
+theme_override_font_sizes/font_size = 32
+text = "ENTER"
+
+[node name="passcode" type="TextEdit" parent="CanvasLayer/front" unique_id=1334934898]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0320001
+offset_left = 441.0
+offset_top = 414.0
+offset_right = -479.0
+offset_bottom = -198.73602
+theme_override_fonts/font = ExtResource("6_83tf8")
+theme_override_font_sizes/font_size = 40
+placeholder_text = "PASSCODE"
+
+[node name="wrong" type="Label" parent="CanvasLayer/front" unique_id=113430891]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 423.0
+offset_top = 387.0
+offset_right = -460.0
+offset_bottom = -235.0
+theme_override_fonts/font = ExtResource("6_83tf8")
+text = "PASSCODE IS WRONG. TRY AGAIN"
+
+[node name="P" type="Sprite2D" parent="CanvasLayer/front" unique_id=974195906]
+position = Vector2(739, 115)
+scale = Vector2(3, 3)
+texture = ExtResource("7_enqdf")
+
+[node name="P" type="Area2D" parent="CanvasLayer/front/P" unique_id=911414879]
+top_level = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/front/P/P" unique_id=1721296594]
+position = Vector2(739, 115)
+shape = SubResource("RectangleShape2D_q7pjq")
+
+[node name="Label" type="Label" parent="CanvasLayer/front" unique_id=779729402]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.99200004
+anchor_bottom = 1.011
+offset_left = 478.0
+offset_top = 210.0
+offset_right = -508.78406
+offset_bottom = -308.12805
+theme_override_fonts/font = ExtResource("6_83tf8")
+theme_override_font_sizes/font_size = 32
+text = "WELCOME
+
+   DATE
+03/11/26"
+
+[node name="Label2" type="Label" parent="CanvasLayer/front" unique_id=1961723374]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.99200004
+anchor_bottom = 1.011
+offset_left = 460.0
+offset_top = 360.0
+offset_right = -495.78406
+offset_bottom = -277.12805
+theme_override_fonts/font = ExtResource("6_83tf8")
+theme_override_font_sizes/font_size = 16
+text = "ENTER THE PASSCODE"
+
+[node name="home" type="Panel" parent="CanvasLayer" unique_id=879752986]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 399.0
+offset_top = 126.0
+offset_right = -441.0
+offset_bottom = -42.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_5xqnf")
+
+[node name="yt" type="Sprite2D" parent="CanvasLayer/home" unique_id=1086346652]
+position = Vector2(90, 100)
+scale = Vector2(5, 5)
+texture = ExtResource("8_lgfmy")
+
+[node name="wa" type="Sprite2D" parent="CanvasLayer/home" unique_id=550761524]
+position = Vector2(215.99998, 98.99999)
+scale = Vector2(5, 5)
+texture = ExtResource("9_5kl8g")
+
+[node name="ps" type="Sprite2D" parent="CanvasLayer/home" unique_id=1152149135]
+position = Vector2(86.99999, 237.99998)
+scale = Vector2(5, 5)
+texture = ExtResource("10_kljjn")
+
+[node name="gallery" type="Sprite2D" parent="CanvasLayer/home" unique_id=1617158229]
+position = Vector2(220.00003, 237)
+scale = Vector2(5, 5)
+texture = ExtResource("11_fqw3r")
+
+[node name="gmail" type="Sprite2D" parent="CanvasLayer/home" unique_id=1466583593]
+position = Vector2(87.99999, 374)
+scale = Vector2(5, 5)
+texture = ExtResource("12_rd5uj")
+
+[node name="H" type="Sprite2D" parent="CanvasLayer/home" unique_id=2023740237]
+position = Vector2(340, -11)
+scale = Vector2(3, 3)
+texture = ExtResource("7_enqdf")
+
+[node name="H" type="Area2D" parent="CanvasLayer/home/H" unique_id=1150399698]
+top_level = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/home/H/H" unique_id=348586020]
+position = Vector2(739, 115)
+shape = SubResource("RectangleShape2D_q7pjq")
+
+[node name="cx" type="Sprite2D" parent="CanvasLayer/home" unique_id=548391974]
+visible = false
+z_index = 1
+position = Vector2(284.08374, 183.29639)
+scale = Vector2(2, 2)
+texture = ExtResource("7_enqdf")
+
+[node name="cx" type="Area2D" parent="CanvasLayer/home/cx" unique_id=803996454]
+position = Vector2(0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/home/cx/cx" unique_id=65593734]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_gnwwf")
+
+[node name="xx" type="Sprite2D" parent="CanvasLayer/home" unique_id=2017411111]
+position = Vector2(284, 35)
+scale = Vector2(2, 2)
+texture = ExtResource("7_enqdf")
+
+[node name="xx" type="Area2D" parent="CanvasLayer/home/xx" unique_id=82018119]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/home/xx/xx" unique_id=1043360646]
+shape = SubResource("RectangleShape2D_ls1u8")
+
+[node name="sm" type="Sprite2D" parent="CanvasLayer/home" unique_id=1634026691]
+position = Vector2(218.99998, 378)
+scale = Vector2(5, 5)
+texture = ExtResource("14_7e2h5")
+
+[node name="sm" type="Area2D" parent="CanvasLayer/home/sm" unique_id=1307979794]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/home/sm/sm" unique_id=2133027341]
+position = Vector2(0, 0.19999695)
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("RectangleShape2D_tpdgj")
+
+[node name="nancypage" type="Sprite2D" parent="CanvasLayer/home" unique_id=1987505673]
+position = Vector2(155.99998, 241.99998)
+scale = Vector2(7, 7)
+texture = ExtResource("15_r7cvq")
+
+[node name="nancypage" type="Area2D" parent="CanvasLayer/home/nancypage" unique_id=498757792]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/home/nancypage/nancypage" unique_id=1545357245]
+position = Vector2(-7.857147, 2.4285698)
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("RectangleShape2D_jh518")
+
+[node name="pic" type="Label" parent="CanvasLayer/home" unique_id=388091763]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -1.261
+anchor_top = -0.279
+anchor_right = 2.4290001
+anchor_bottom = 1.09
+offset_left = 439.432
+offset_top = 313.92
+offset_right = -490.84802
+offset_bottom = -89.20001
+theme_override_fonts/font = ExtResource("6_83tf8")
+theme_override_styles/normal = SubResource("StyleBoxFlat_ymwnx")
+text = "
+
+
+
+
+
+
+
+
+
+CELEBRATING
+OUR 20 YEARS OF
+FRIENDSHIP! @SARAH"
+horizontal_alignment = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/home/pic" unique_id=1045629511]
+position = Vector2(110.999985, 103.99999)
+scale = Vector2(5, 5)
+texture = ExtResource("15_e3utc")
+
+[node name="end" parent="CanvasLayer" unique_id=1436463844 instance=ExtResource("16_e3utc")]
+visible = false
+
+[node name="Button2" type="Button" parent="CanvasLayer" unique_id=1370285662]
+anchors_preset = -1
+anchor_right = 1.011
+anchor_bottom = 1.0
+offset_left = 968.0
+offset_top = 592.0
+offset_right = -15.671997
+theme_override_fonts/font = ExtResource("6_83tf8")
+text = "BACK TO MAIN MENU"
+
+[node name="win" type="Area2D" parent="." unique_id=1954131830]
+script = ExtResource("17_acdgk")
+
+[node name="win" type="CollisionShape2D" parent="win" unique_id=66386682]
+position = Vector2(-104, -3)
+shape = SubResource("RectangleShape2D_hey2k")
+
+[node name="phone" type="Sprite2D" parent="." unique_id=134193423]
+position = Vector2(134.40106, -134.00595)
+rotation = 1.5707964
+texture = ExtResource("5_epfji")
+
+[node name="phone" type="Area2D" parent="phone" unique_id=2073869267]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="phone/phone" unique_id=1345635118]
+shape = SubResource("RectangleShape2D_vorqn")
+
+[connection signal="pressed" from="CanvasLayer/Button" to="." method="_on_button_pressed"]
+[connection signal="input_event" from="CanvasLayer/Y/Y" to="." method="_on_y_input_event"]
+[connection signal="gui_input" from="CanvasLayer/email" to="." method="_on_email_gui_input"]
+[connection signal="pressed" from="CanvasLayer/front/enter" to="." method="_on_enter_pressed"]
+[connection signal="pressed" from="CanvasLayer/front/enter" to="CanvasLayer/front" method="_on_enter_pressed"]
+[connection signal="input_event" from="CanvasLayer/front/P/P" to="." method="_on_p_input_event"]
+[connection signal="input_event" from="CanvasLayer/home/H/H" to="." method="_on_h_input_event"]
+[connection signal="input_event" from="CanvasLayer/home/cx/cx" to="." method="_on_cx_input_event"]
+[connection signal="input_event" from="CanvasLayer/home/xx/xx" to="." method="_on_xx_input_event"]
+[connection signal="input_event" from="CanvasLayer/home/sm/sm" to="." method="_on_sm_input_event"]
+[connection signal="input_event" from="CanvasLayer/home/sm/sm" to="." method="_on_area_2d_input_event"]
+[connection signal="input_event" from="CanvasLayer/home/nancypage/nancypage" to="." method="_on_nancypage_input_event"]
+[connection signal="pressed" from="CanvasLayer/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="body_entered" from="win" to="." method="_on_win_body_entered"]
+[connection signal="input_event" from="phone/phone" to="." method="_on_phone_input_event"]

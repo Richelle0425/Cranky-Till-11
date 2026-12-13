@@ -1,0 +1,409 @@
+[gd_scene format=3 uid="uid://b1q3ismcrj63j"]
+
+[ext_resource type="Script" uid="uid://cw5bi2w08jl1u" path="res://scenes/level_1.gd" id="1_5xbjy"]
+[ext_resource type="PackedScene" uid="uid://bvain4l6kbbq" path="res://scenes/game.tscn" id="1_rus8k"]
+[ext_resource type="Texture2D" uid="uid://dp5dbto10gxi2" path="res://assets/CT11_lock.png" id="3_4nkto"]
+[ext_resource type="Texture2D" uid="uid://dfv07076mkvvl" path="res://assets/CT11_key.png" id="3_15mv3"]
+[ext_resource type="Texture2D" uid="uid://fl4eado0dexp" path="res://assets/CT11_X.png" id="4_2y5yt"]
+[ext_resource type="FontFile" uid="uid://d1n8gtpf60kow" path="res://Pixel1.ttf" id="4_5xbjy"]
+[ext_resource type="Texture2D" uid="uid://hed1wqqhah8a" path="res://assets/CT11_debticon.png" id="4_go7sj"]
+[ext_resource type="Texture2D" uid="uid://0ju62esj2cw5" path="res://assets/CT11_drawer.png" id="5_fcfvj"]
+[ext_resource type="Texture2D" uid="uid://c4bc6w125efes" path="res://assets/CT11_drawerkey.png" id="6_pa8r4"]
+[ext_resource type="Texture2D" uid="uid://crrdxmhsntbmg" path="res://assets/CT11_drawerempty.png" id="7_pa8r4"]
+[ext_resource type="Script" uid="uid://dwtdwxaildxas" path="res://scenes/mc.gd" id="8_6dial"]
+[ext_resource type="Texture2D" uid="uid://7r3nhdnofeiu" path="res://assets/CT11_debt.png" id="9_e3sih"]
+[ext_resource type="Script" uid="uid://m3mhun3cuojm" path="res://scenes/win.gd" id="12_2aecg"]
+[ext_resource type="Texture2D" uid="uid://1e7n8dujdpu5" path="res://assets/CT11_debtempty.png" id="12_7gny6"]
+[ext_resource type="PackedScene" uid="uid://dsxvi6jhjbdld" path="res://scenes/mc.tscn" id="14_6dial"]
+[ext_resource type="PackedScene" uid="uid://ck5veutttidrn" path="res://scenes/DAY1.tscn" id="16_7nomh"]
+
+[sub_resource type="Theme" id="Theme_e3sih"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2y5yt"]
+bg_color = Color(0.8913392, 0.7498433, 0.49131495, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.42043036, 0.17938459, 2.0214916e-06, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_15mv3"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_go7sj"]
+size = Vector2(14.666687, 15)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7nomh"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4nkto"]
+size = Vector2(10, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_15mv3"]
+size = Vector2(12, 9.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e3sih"]
+size = Vector2(12, 6.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2y5yt"]
+size = Vector2(12, 15)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2os1m"]
+size = Vector2(12, 5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2aecg"]
+size = Vector2(110, 78)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6dial"]
+size = Vector2(12, 12)
+
+[node name="Level 1" type="Node2D" unique_id=82385329]
+script = ExtResource("1_5xbjy")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=117987489]
+
+[node name="nokey" type="Panel" parent="CanvasLayer" unique_id=1124563820]
+offset_left = 307.0
+offset_top = 556.0
+offset_right = 875.0
+offset_bottom = 637.0
+size_flags_vertical = 8
+
+[node name="label" type="Label" parent="CanvasLayer/nokey" unique_id=1027942727]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = 7.0
+offset_right = -12.0
+offset_bottom = -10.0
+theme_override_fonts/font = ExtResource("4_5xbjy")
+theme_override_font_sizes/font_size = 64
+text = "YOU NEED A KEY"
+
+[node name="Timer" type="Timer" parent="CanvasLayer/nokey/label" unique_id=1078652586]
+one_shot = true
+
+[node name="Panel" type="Panel" parent="CanvasLayer" unique_id=1048052365]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 990.0
+offset_top = 180.0
+offset_right = -27.0
+offset_bottom = -104.0
+theme = SubResource("Theme_e3sih")
+theme_override_styles/panel = SubResource("StyleBoxFlat_2y5yt")
+
+[node name="key" type="Sprite2D" parent="CanvasLayer/Panel" unique_id=1481765651]
+z_index = 2
+position = Vector2(69, 67)
+scale = Vector2(10, 10)
+texture = ExtResource("3_15mv3")
+
+[node name="Panel" type="Panel" parent="CanvasLayer/Panel" unique_id=471426237]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -7.3320003
+anchor_top = -0.50200003
+anchor_right = 1.2140001
+anchor_bottom = 1.279
+offset_left = 1005.82
+offset_top = 197.72801
+offset_right = -45.890015
+offset_bottom = -349.55603
+
+[node name="Panel2" type="Panel" parent="CanvasLayer/Panel" unique_id=633050205]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -7.3320003
+anchor_top = -0.50200003
+anchor_right = 1.2140001
+anchor_bottom = 1.279
+offset_left = 1005.82
+offset_top = 430.72803
+offset_right = -45.890015
+offset_bottom = -116.55603
+
+[node name="Panel3" type="Panel" parent="CanvasLayer/Panel" unique_id=1550519602]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -7.3320003
+anchor_top = -0.50200003
+anchor_right = 1.2140001
+anchor_bottom = 1.279
+offset_left = 1005.82
+offset_top = 314.72803
+offset_right = -45.890015
+offset_bottom = -232.55603
+
+[node name="debt" type="Sprite2D" parent="CanvasLayer/Panel" unique_id=440724782]
+position = Vector2(66, 182)
+scale = Vector2(5, 5)
+texture = ExtResource("4_go7sj")
+
+[node name="debt" type="Panel" parent="CanvasLayer" unique_id=990153713]
+z_index = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 347.0
+offset_top = 47.0
+offset_right = -311.0
+offset_bottom = -116.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_15mv3")
+
+[node name="Label" type="Label" parent="CanvasLayer/debt" unique_id=437664645]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.698
+anchor_top = -0.101
+anchor_right = 1.6350001
+anchor_bottom = 1.2900001
+offset_left = 376.812
+offset_top = 74.975006
+offset_right = -348.69006
+offset_bottom = -115.84003
+theme_override_colors/font_color = Color(0.3076527, 0.2024484, 0.058487855, 1)
+theme_override_fonts/font = ExtResource("4_5xbjy")
+theme_override_font_sizes/font_size = 24
+text = "DEAR MRS NANCY,
+
+YOU HAVE YET TO PAY THE 
+RENT FEE FOR THIS MONTH.
+
+THIS IS A REMINDER TO
+PAY YOUR DEBT BEFORE
+11.11.2026. 
+
+TOTAL MONEY TO BE PAID : $3500
+
+THANK YOU.
+
+BEST REGARDS,
+SARAH LEE
+LANDLORD OF ROSEVILLE APT
+"
+
+[node name="x" type="Sprite2D" parent="CanvasLayer/debt" unique_id=1075618809]
+position = Vector2(524, 23)
+scale = Vector2(3, 3)
+texture = ExtResource("4_2y5yt")
+
+[node name="x" type="Area2D" parent="CanvasLayer/debt/x" unique_id=1343866581]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/debt/x/x" unique_id=597590680]
+position = Vector2(-9.864569e-06, 1.2814999e-06)
+shape = SubResource("RectangleShape2D_go7sj")
+
+[node name="Time" type="Panel" parent="CanvasLayer" unique_id=1511413632]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1014.0
+offset_bottom = -612.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Time" unique_id=2135784611]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 28.882002
+anchor_bottom = 16.302
+offset_left = 9.330996
+offset_top = 8.438564
+offset_right = -1105.949
+offset_bottom = -555.4335
+text = "Time : "
+
+[node name="fail" type="Panel" parent="CanvasLayer" unique_id=177843880]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 7.0
+offset_right = -566.0
+offset_bottom = -557.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/fail" unique_id=1280493676]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.52400005
+anchor_top = -6.623
+anchor_right = 1.4810001
+anchor_bottom = 1.0
+offset_left = 316.82404
+offset_top = 580.33203
+offset_right = -277.05603
+offset_bottom = -12.0
+theme_override_fonts/font = ExtResource("4_5xbjy")
+theme_override_font_sizes/font_size = 32
+text = "TASK STATUS : NOT COMPLETED"
+
+[node name="Label2" type="Label" parent="CanvasLayer/fail" unique_id=1171281636]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.988
+anchor_bottom = 7.741
+offset_left = 21.0
+offset_top = 61.0
+offset_right = -685.088
+offset_bottom = -566.244
+theme_override_colors/font_color = Color(1, 0.13999999, 0.13999999, 1)
+theme_override_fonts/font = ExtResource("4_5xbjy")
+text = "TASK :  FIND OUT A POSSIBLE CAUSE"
+
+[node name="end" parent="CanvasLayer" unique_id=1436463844 instance=ExtResource("16_7nomh")]
+visible = false
+z_index = 2
+
+[node name="Y" type="Sprite2D" parent="CanvasLayer" unique_id=2082333254]
+position = Vector2(967, 203)
+scale = Vector2(3, 3)
+texture = ExtResource("4_2y5yt")
+
+[node name="Y" type="Area2D" parent="CanvasLayer/Y" unique_id=755703234]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/Y/Y" unique_id=1738900025]
+position = Vector2(-9.536743e-06, 0)
+shape = SubResource("RectangleShape2D_go7sj")
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=696764239]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 992.0
+offset_top = 547.0
+offset_right = -3.0
+offset_bottom = -59.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.18359005, 0.18359059, 0.18359026, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_5xbjy")
+theme_override_styles/normal = SubResource("StyleBoxFlat_7nomh")
+text = "SHOW INVENTORY"
+
+[node name="Button2" type="Button" parent="CanvasLayer" unique_id=2081119396]
+anchors_preset = -1
+anchor_right = 1.011
+anchor_bottom = 1.0
+offset_left = 968.0
+offset_top = 592.0
+offset_right = -15.671997
+theme_override_fonts/font = ExtResource("4_5xbjy")
+text = "BACK TO MAIN MENU"
+
+[node name="game" parent="." unique_id=2085636246 instance=ExtResource("1_rus8k")]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=499974146]
+position = Vector2(151.74841, -122.010254)
+texture = ExtResource("3_4nkto")
+
+[node name="drawer" type="Area2D" parent="Sprite2D" unique_id=1227194763]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/drawer" unique_id=559772037]
+shape = SubResource("RectangleShape2D_4nkto")
+
+[node name="leftdrawer" type="Sprite2D" parent="." unique_id=942932148]
+position = Vector2(48, -126)
+texture = ExtResource("5_fcfvj")
+
+[node name="leftdrawer" type="Area2D" parent="leftdrawer" unique_id=179901167]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="leftdrawer/leftdrawer" unique_id=1786639677]
+position = Vector2(0, 3.25)
+shape = SubResource("RectangleShape2D_15mv3")
+
+[node name="drawerkey" type="Sprite2D" parent="." unique_id=176601948]
+position = Vector2(48, -129)
+texture = ExtResource("6_pa8r4")
+
+[node name="drawerkey" type="Area2D" parent="drawerkey" unique_id=349557811]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="drawerkey/drawerkey" unique_id=1047452372]
+position = Vector2(0, 4.75)
+shape = SubResource("RectangleShape2D_e3sih")
+
+[node name="leftdrawerempty" type="Sprite2D" parent="." unique_id=278781143]
+position = Vector2(48, -120.5)
+texture = ExtResource("7_pa8r4")
+
+[node name="leftdrawerempty" type="Area2D" parent="leftdrawerempty" unique_id=1294641810]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="leftdrawerempty/leftdrawerempty" unique_id=2021336468]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_2y5yt")
+
+[node name="debtdrawer" type="Sprite2D" parent="." unique_id=1029885939]
+position = Vector2(152, -122)
+texture = ExtResource("9_e3sih")
+
+[node name="debtdrawer" type="Area2D" parent="debtdrawer" unique_id=62596696]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="debtdrawer/debtdrawer" unique_id=768751002]
+position = Vector2(0, -1.5)
+shape = SubResource("RectangleShape2D_2os1m")
+
+[node name="win" type="Area2D" parent="." unique_id=935331480]
+script = ExtResource("12_2aecg")
+
+[node name="win" type="CollisionShape2D" parent="win" unique_id=1285058248]
+position = Vector2(-104, -3)
+shape = SubResource("RectangleShape2D_2aecg")
+
+[node name="debtempty" type="Sprite2D" parent="." unique_id=1323798117]
+position = Vector2(152, -120.5)
+texture = ExtResource("12_7gny6")
+
+[node name="debtempty" type="Area2D" parent="debtempty" unique_id=255499725]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="debtempty/debtempty" unique_id=1551331710]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_6dial")
+
+[node name="mc" parent="." unique_id=1167949610 instance=ExtResource("14_6dial")]
+z_index = 1
+position = Vector2(-121, -23)
+script = ExtResource("8_6dial")
+
+[node name="Camera2D" type="Camera2D" parent="mc" unique_id=1077678993]
+zoom = Vector2(5, 5)
+limit_left = -160
+limit_top = -180
+limit_right = 160
+limit_bottom = 180
+
+[connection signal="timeout" from="CanvasLayer/nokey/label/Timer" to="." method="_on_timer_timeout"]
+[connection signal="input_event" from="CanvasLayer/debt/x/x" to="." method="_on_x_input_event"]
+[connection signal="input_event" from="CanvasLayer/Y/Y" to="." method="_on_y_input_event"]
+[connection signal="pressed" from="CanvasLayer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="input_event" from="Sprite2D/drawer" to="." method="_on_drawer_input_event"]
+[connection signal="mouse_entered" from="Sprite2D/drawer" to="." method="change_cursor_hand"]
+[connection signal="mouse_exited" from="Sprite2D/drawer" to="." method="change_cursor_back"]
+[connection signal="input_event" from="leftdrawer/leftdrawer" to="." method="_on_leftdrawer_input_event"]
+[connection signal="input_event" from="drawerkey/drawerkey" to="." method="_on_drawerkey_input_event"]
+[connection signal="input_event" from="drawerkey/drawerkey" to="." method="_on_leftdrawer_input_event"]
+[connection signal="input_event" from="leftdrawerempty/leftdrawerempty" to="." method="_on_leftdrawerempty_input_event"]
+[connection signal="input_event" from="debtdrawer/debtdrawer" to="." method="_on_debtdrawer_input_event"]
+[connection signal="body_entered" from="win" to="." method="_on_win_body_entered"]
+[connection signal="body_entered" from="win" to="mc" method="_on_win_body_entered"]
+[connection signal="input_event" from="debtempty/debtempty" to="." method="_on_debtempty_input_event"]

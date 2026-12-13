@@ -1,0 +1,191 @@
+[gd_scene format=3 uid="uid://dhwdahheu78wj"]
+
+[ext_resource type="Texture2D" uid="uid://2xmt2tp3piba" path="res://assets/CT11_level.png" id="1_hrtbl"]
+[ext_resource type="Script" uid="uid://cnuepdfntxgij" path="res://scenes/button.gd" id="2_p1trg"]
+[ext_resource type="FontFile" uid="uid://d1n8gtpf60kow" path="res://Pixel1.ttf" id="3_lgrci"]
+[ext_resource type="Script" uid="uid://bvqjy5gj6p22f" path="res://scenes/button_11.gd" id="4_p1trg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jyhfs"]
+bg_color = Color(0.57, 0.394345, 0.3249, 1)
+border_width_left = 20
+border_width_top = 20
+border_width_right = 20
+border_width_bottom = 20
+border_color = Color(0.67, 0.5695, 0.469, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tbgi4"]
+texture = ExtResource("1_hrtbl")
+
+[node name="Control" type="Control" unique_id=1420024774]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=1510697264]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -12.0
+offset_bottom = 13.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_jyhfs")
+
+[node name="Panel" type="Panel" parent="Panel" unique_id=51486199]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 181.0
+offset_top = -47.0
+offset_right = -183.0
+offset_bottom = 89.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_tbgi4")
+
+[node name="Button" type="Button" parent="Panel" unique_id=1176453812]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 339.0
+offset_top = 517.0
+offset_right = -702.0
+offset_bottom = -35.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_p1trg")
+
+[node name="Button2" type="Button" parent="Panel" unique_id=444459951]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.034
+offset_left = 267.0
+offset_top = 389.0
+offset_right = -787.0
+offset_bottom = -193.474
+
+[node name="Button3" type="Button" parent="Panel" unique_id=67618261]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 260.0
+offset_top = 228.0
+offset_right = -792.0
+offset_bottom = -314.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button4" type="Button" parent="Panel" unique_id=596112356]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 322.0
+offset_top = 108.0
+offset_right = -725.0
+offset_bottom = -445.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button5" type="Button" parent="Panel" unique_id=1380399207]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 460.0
+offset_top = 34.0
+offset_right = -606.0
+offset_bottom = -525.0
+
+[node name="Button6" type="Button" parent="Panel" unique_id=1686770225]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 593.0
+offset_top = 33.0
+offset_right = -473.0
+offset_bottom = -519.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button7" type="Button" parent="Panel" unique_id=1261619705]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 715.0
+offset_top = 85.0
+offset_right = -330.0
+offset_bottom = -457.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button8" type="Button" parent="Panel" unique_id=1723576342]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 766.0
+offset_top = 237.0
+offset_right = -269.0
+offset_bottom = -310.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button9" type="Button" parent="Panel" unique_id=2076561877]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 769.0
+offset_top = 377.0
+offset_right = -265.0
+offset_bottom = -147.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button10" type="Button" parent="Panel" unique_id=794023938]
+layout_mode = 0
+offset_left = 706.0
+offset_top = 527.0
+offset_right = 836.0
+offset_bottom = 632.0
+
+[node name="Button11" type="Button" parent="Panel" unique_id=152444437]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 517.0
+offset_top = 548.0
+offset_right = -523.0
+offset_bottom = -23.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.11372549, 0.10980392, 0.14117648, 1)
+theme_override_fonts/font = ExtResource("3_lgrci")
+theme_override_font_sizes/font_size = 64
+text = "11"
+script = ExtResource("4_p1trg")
+
+[connection signal="pressed" from="Panel/Button" to="Panel/Button" method="_on_pressed"]
+[connection signal="pressed" from="Panel/Button2" to="Panel/Button" method="_on_button_2_pressed"]
+[connection signal="pressed" from="Panel/Button3" to="Panel/Button" method="_on_button_3_pressed"]
+[connection signal="pressed" from="Panel/Button4" to="Panel/Button" method="_on_button_4_pressed"]
+[connection signal="pressed" from="Panel/Button5" to="Panel/Button" method="_on_button_5_pressed"]
+[connection signal="pressed" from="Panel/Button6" to="Panel/Button" method="_on_button_6_pressed"]
+[connection signal="pressed" from="Panel/Button7" to="Panel/Button" method="_on_button_7_pressed"]
+[connection signal="pressed" from="Panel/Button8" to="Panel/Button" method="_on_button_8_pressed"]
+[connection signal="pressed" from="Panel/Button9" to="Panel/Button" method="_on_button_9_pressed"]
+[connection signal="pressed" from="Panel/Button10" to="Panel/Button" method="_on_button_10_pressed"]
+[connection signal="pressed" from="Panel/Button11" to="Panel/Button" method="_on_button_11_pressed"]
+[connection signal="pressed" from="Panel/Button11" to="Panel/Button11" method="_on_pressed"]

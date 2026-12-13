@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://cjefclsyedoit"]
+
+[ext_resource type="FontFile" uid="uid://d1n8gtpf60kow" path="res://Pixel1.ttf" id="1_dw7ve"]
+[ext_resource type="Script" uid="uid://d31ntwr5021q2" path="res://scenes/next.gd" id="2_fw4ih"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7ownm"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l6mi7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tdi4u"]
+bg_color = Color(0.32729903, 0.3272991, 0.3272989, 1)
+
+[node name="end" type="Control" unique_id=1436463844]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=1025374287]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0270001
+offset_right = 4.0
+offset_bottom = -10.496033
+theme_override_styles/panel = SubResource("StyleBoxFlat_7ownm")
+
+[node name="Label" type="Label" parent="Panel" unique_id=2043053454]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -5.0
+offset_right = 2398.0
+offset_bottom = 694.0
+theme_override_fonts/font = ExtResource("1_dw7ve")
+theme_override_font_sizes/font_size = 24
+text = "MOM: ACTUALLY, YOUR DAD DIDN’T LEAVE YOU. HE DIED. 
+SORRY IF I AM CRANKY LATELY,
+
+I JUST… MISS YOUR DAD A LOT. HE WAS THE SWEETEST MAN EVER.
+ WE FIRST MET ON A RAINY DAY. I WAS WEARING A PINK DRESS AND 
+HE WAS WEARING A NAVY SUIT. WE FELL IN LOVE IN FIRST SIGHT. 
+ORANGES WERE MY FAVOURITE FOOD. YOUR DAD WOULD GIFT ME LAVENDERS,
+MY FAVOURITE FLOWER, EVERY VALENTINES DAY. 
+HE WOULD GIVE ME CHOCOLATES JUST BECAUSE. 
+THEN WE GET MARRIED. AND HAD YOU. YOU WERE A BLESSING.
+ BUT, WHILE TRYING TO BUY ME ORANGES, HE DIED. 
+HE DIED ON THE DAY YOU WERE BORN. 
+HE DID NOT EVEN GET TO MEET YOU. 
+ME : WHY YOU NEVER TELL ME?
+MOM : I DID NOT WANT YOU TO ASSOCIATE YOUR BIRTHDAY
+WITH YOUR FATHER’S DEATH. BUT, SEEING YOU WEARING
+THE DRESS REMINDED ME WHEN I WAS YOUNG.  SMELLING ORANGES 
+REMINDED ME OF HIM. AND THEY MADE ME FEEL VERY SICK AND SAD. 
+ME : MOM, THIS IS SOMETHING WE SHOULD CARRY TOGETHER, 
+
+LETS GO TO HIS FUNERAL LATER.   
+
+THE END.
+
+"
+justification_flags = 161
+
+[node name="Label2" type="Label" parent="Panel" unique_id=304513430]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 908.0
+offset_top = 387.0
+offset_right = -20.0
+offset_bottom = -203.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "*sorry lol i genuinely did not
+ have time to visualise these*"
+
+[node name="next" type="Button" parent="." unique_id=1699749800]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.021
+offset_left = 901.0
+offset_top = 549.0
+offset_right = -27.0
+offset_bottom = -33.608032
+theme_override_fonts/font = ExtResource("1_dw7ve")
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxFlat_l6mi7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_tdi4u")
+text = "NEXT"
+script = ExtResource("2_fw4ih")
+
+[connection signal="pressed" from="next" to="next" method="_on_pressed"]
